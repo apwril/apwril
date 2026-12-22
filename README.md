@@ -3,7 +3,7 @@ Hi, I'm April. I'm a software engineer from the UK interested in compilers, stat
 I frequently contribute to [OpenJDK](https://github.com/openjdk/jdk) (mostly HotSpot C2, GC and runtime).
 
 <details>
-<summary>Integrated OpenJDK pull requests (21)</summary>
+<summary>Integrated OpenJDK changes</summary>
 
 - [#34448](https://github.com/openjdk/jdk/pull/34448) 8384834: Obsolete CompilationMode flag
 - [#33674](https://github.com/openjdk/jdk/pull/33674) 8396021: C2: Missed Ideal optimization opportunity in PhaseIterGVN for OrI, OrL, AddI, AddL (optimization to RotateRight)
